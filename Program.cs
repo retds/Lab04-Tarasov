@@ -9,17 +9,33 @@
 //     Console.WriteLine($"Осталось до совершеннолетия: {18 - age}");
 // }
 
+// int age = 16;
+// if(age < 13)
+// {
+//     Console.WriteLine("Ребёнок");
+// }else if(age < 18){
+//     Console.WriteLine("Подросток");
+// }else if(age <= 59)
+// {
+//     Console.WriteLine("Взрослый");
+// }
+// else
+// {
+//     Console.WriteLine("Пенсионер");
+// }
+
+
 int age = 16;
-if(age < 13)
+double height = 1.4;
+bool flag = false;
+if (age >= 14 && height >= 1.5)
 {
-    Console.WriteLine("Ребёнок");
-}else if(age < 18){
-    Console.WriteLine("Подросток");
-}else if(age <= 59)
+    Console.WriteLine("Можно кататься");
+}else if(height <= 1.5 && flag == true)
 {
-    Console.WriteLine("Взрослый");
+    Console.WriteLine("Можно кататься");
 }
 else
 {
-    Console.WriteLine("Пенсионер");
+    Console.WriteLine("Пока нельзя");
 }
